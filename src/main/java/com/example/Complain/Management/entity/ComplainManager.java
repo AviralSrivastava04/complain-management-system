@@ -1,6 +1,5 @@
-package com.example.Complain.Management.enitity;
+package com.example.Complain.Management.entity;
 
-import com.example.Complain.Management.enums.ComplainStatus;
 import jakarta.persistence.*;
 import lombok.Data;
 

@@ -1,6 +1,6 @@
 package com.example.Complain.Management.dto.output;
 
-import com.example.Complain.Management.enitity.ComplainManager;
+import com.example.Complain.Management.entity.ComplainManager;
 import com.example.Complain.Management.enums.ComplainStatus;
 import lombok.Data;
 

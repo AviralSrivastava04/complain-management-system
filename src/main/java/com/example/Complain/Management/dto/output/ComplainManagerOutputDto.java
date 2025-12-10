@@ -1,7 +1,6 @@
 package com.example.Complain.Management.dto.output;
 
-import com.example.Complain.Management.enitity.Complain;
-import jakarta.persistence.*;
+import com.example.Complain.Management.entity.Complain;
 import lombok.Data;
 
 import java.util.List;
